@@ -1,0 +1,48 @@
+/* Local Font Files - Noto Serif Thai */
+/* Only weights 400, 600, 700 - No condensed fonts */
+
+@font-face {
+    font-family: 'Noto Serif Thai';
+    src: url('./noto-sans/NotoSerifThai-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Serif Thai';
+    src: url('./noto-sans/NotoSerifThai-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Noto Serif Thai';
+    src: url('./noto-sans/NotoSerifThai-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Font Classes */
+.font-thai {
+    font-family: 'Noto Serif Thai', serif;
+}
+
+.font-english {
+    font-family: 'Noto Serif Thai', serif;
+}
+
+/* Weight Utility Classes */
+.text-regular {
+    font-weight: 400;
+}
+
+.text-semibold {
+    font-weight: 600;
+}
+
+.text-bold {
+    font-weight: 700;
+}
